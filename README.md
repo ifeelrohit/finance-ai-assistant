@@ -2,53 +2,55 @@
 
 ## Overview
 
-Finance AI Assistant is a Claude-powered educational assistant designed to help Indian borrowers understand different loan products and make informed financial decisions.
+Finance AI Assistant is a Claude-powered educational assistant designed to help users understand Indian loan products and make informed borrowing decisions.
+
+## Problem
+
+Many borrowers do not understand the differences between loan products, eligibility requirements, documentation needs, and repayment considerations.
+
+## Solution
+
+Built a custom AI assistant using Claude and a structured finance knowledge base to answer common borrower questions.
 
 ## Supported Loan Types
 
-* Home Loan (HL)
-* Personal Loan (PL)
-* Business Loan (BL)
-* Vehicle Loan (VL)
-* Balance Transfer (BT)
+- Home Loan (HL)
+- Personal Loan (PL)
+- Business Loan (BL)
+- Vehicle Loan (VL)
+- Balance Transfer (BT)
 
 ## Features
 
-* Explains loan products
-* Compares loan options
-* Provides eligibility guidance
-* Lists required documents
-* Highlights advantages and disadvantages
-* Helps users understand borrowing options
+- Loan product explanations
+- Eligibility guidance
+- Document requirements
+- Loan comparisons
+- Borrowing recommendations
+- Responsible borrowing education
 
-## Project Components
+## Sample Questions
 
-### Knowledge Base
+- I want to buy my first home.
+- I need funds for medical expenses.
+- I want to expand my business.
+- I want to purchase a vehicle.
+- I found a lower interest rate on my current loan.
 
-A structured document containing information about major Indian loan products.
+## Project Files
 
-### Project Instructions
+- Financial AI Knowledge Base
+- Finance AI Assistant Project Overview
+- Claude Project Screenshots
 
-Custom Claude instructions that guide responses and ensure responsible financial guidance.
+## Skills Demonstrated
 
-### Evaluation
-
-The assistant was tested using multiple borrower scenarios including home purchase, business expansion, vehicle purchase, emergency funding, and balance transfer use cases.
-
-## Example Questions
-
-* I want to buy my first house.
-* I need ₹2 lakh urgently.
-* I want to expand my business.
-* I want to purchase a new vehicle.
-* I found a lower interest rate for my existing loan.
-
-## Tools Used
-
-* Claude
-* Prompt Engineering
-* Knowledge Base Design
-* Financial Domain Knowledge
+- AI Fluency
+- Prompt Engineering
+- Knowledge Base Design
+- Business Process Understanding
+- Financial Product Knowledge
+- AI-Assisted Problem Solving
 
 ## Author
 
